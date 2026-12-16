@@ -1,6 +1,6 @@
 ### hi
 
-full-stack dev and cs student.
+cs student and future full-stack dev.
 
 big halo fan. mostly into campaigns, anime and series.
 
