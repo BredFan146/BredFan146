@@ -1,16 +1,16 @@
-## Hi there 👋
+<img align="right" width="220" src="hhttps://media1.tenor.com/m/6XXEV769QqMAAAAd/anko-uguisu-call-of-the-night.gif" alt="anko" />
 
-<!--
-**BredFan146/BredFan146** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### hi
 
-Here are some ideas to get you started:
+full-stack dev and cs student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+big halo fan. mostly into campaigns, anime and series.
+
+#### stack
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,nestjs,nodejs,tailwind,postgres,prisma,blender,git,linux&theme=dark" alt="stack" />
+  </a>
+</p>
+
+<br clear="right"/>
