@@ -7,7 +7,7 @@ big halo fan. mostly into campaigns, anime and series.
 #### stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,nestjs,nodejs,tailwind,postgres,prisma,blender,git,linux&theme=dark" alt="stack" />
+    <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,postgres&theme=dark" alt="stack" />
   </a>
 </p>
 
